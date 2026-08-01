@@ -1,54 +1,82 @@
 <div align="center">
 
-# Hi 👋, I'm Krsxh
+# 👋 Hi, I'm Krishna (Krsxh)
 
-### 💻 Full Stack Developer • UI/UX Designer • Content Creator
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FF3B3B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Python+Developer;Web+%26+App+Developer;UI%2FUX+%26+GFX+Designer;AI+Enthusiast;Always+Learning+Something+New" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF3B3B&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Open+Source+Enthusiast;Building+Modern+Web+Apps;Always+Learning+Something+New" />
+<img src="https://komarev.com/ghpvc/?username=KrsxhYT&style=for-the-badge&color=red"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-- 🔭 Building modern web applications
-- 🌱 Learning new technologies every day
-- 💡 Interested in Web Development, AI & Open Source
-- 🎨 UI/UX & Graphic Design Enthusiast
-- 📫 Reach me: **krishnaagfxs@gmail.com**
+```yaml
+Name      : Krishna
+Username  : KrsxhYT
+Known As  : Krsxh • ExeItachi
+Age       : 17
+Location  : Rajasthan, India 🇮🇳
+Education : 12th Pass
+
+Passion   : Coding • Designing • AI • Learning
+Personality : Ambivert
+Mind      : Calm • Calculated • Curious
+Goal      : Build impactful software & useful AI tools
+```
 
 ---
 
-## 🌐 Portfolio
+# 💻 Skills
 
-🔗 https://krsxhportfolio.vercel.app
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
+### 🌐 Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,photoshop,vercel" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,mysql,firebase" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+### 🐍 Python
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,flask,django" />
+</p>
+
+---
+
+### 📱 App Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,androidstudio,kotlin" />
+</p>
+
+---
+
+### 🎨 Design
+
+- UI/UX Design
+- Graphic Design
+- Photoshop
+- Figma
+- Branding
+- Logo Design
+
+---
+
+### 🤖 Artificial Intelligence
+
+- AI Prompt Engineering
+- AI Automation
+- AI Productivity
+- LLM Tools
+- AI Workflows
+- Generative AI Applications
+
+---
+
+# 📊 GitHub Stats
 
 <p align="center">
 
@@ -58,10 +86,6 @@
 
 </p>
 
----
-
-## 🔥 GitHub Streak
-
 <p align="center">
 
 <img src="https://streak-stats.demolab.com?user=KrsxhYT&theme=tokyonight&hide_border=true"/>
@@ -70,36 +94,77 @@
 
 ---
 
-## 📌 Featured Projects
+# 🚀 Featured Work
 
-- 🌐 Portfolio Website
+- 🌐 Modern Websites
+- 📱 Android Applications
 - 🤖 AI Projects
-- 📱 Full Stack Apps
-- 🎨 UI Components
+- 🐍 Python Tools
+- 🎨 Graphic Design
 - ⚡ Open Source Projects
 
 ---
 
-## 📫 Connect With Me
+# 🌍 Portfolio
 
-<p>
+### 🌐 Website
 
-<a href="mailto:krishnaagfxs@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+https://krsxhportfolio.vercel.app
 
-<a href="https://krsxhportfolio.vercel.app">
-Portfolio
-</a>
+---
+
+# 📫 Connect With Me
+
+<p align="left">
+
+📧 **Email**
+<br>
+krishnaagfxs@gmail.com
+
+📢 **Telegram**
+<br>
+https://t.me/KrsxhPy
+
+📢 **Telegram Channel**
+<br>
+https://t.me/ItachiCodes
+
+👥 **Telegram Community**
+<br>
+https://t.me/KnxGang
+
+🎥 **YouTube**
+<br>
+https://youtube.com/@ExeItachiYT
 
 </p>
 
 ---
 
+# 📖 Philosophy
+
+> **"Stay Calm. Stay Original. Keep Building."**
+
+Inspired by the teachings of the **Bhagavad Gita** 🕉️
+
+---
+
+# 📜 Disclaimer
+
+✔️ This profile represents my personal work and creative projects.
+
+✔️ Everything shared here is intended for educational, creative, and informational purposes.
+
+✔️ I do not support or promote illegal activities.
+
+✔️ Respect everyone. Stay original. Never stop learning.
+
+---
+
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+## ⭐ Thanks for visiting my profile!
 
-![](https://komarev.com/ghpvc/?username=KrsxhYT&style=for-the-badge&color=red)
+If you like my work, consider following me and checking out my repositories.
 
 </div>
