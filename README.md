@@ -1,166 +1,167 @@
-<p align="center">
 
-# 👋 Hi, I'm Krishna (Krsxh)
+<div align="center">
 
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,100:25104A&height=190&section=header&text=KRSXH&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=Developer%20%7C%20Creator%20%7C%20Designer&descSize=16&descColor=C4B5FD&descAlignY=68" width="100%" />
 
-<p align="center">
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FF3B3B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Python+Developer;Web+%26+App+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Developer;Web+%26+Android+Developer;Open+Source+Enthusiast;Graphic+Designer;Always+Learning.+Always+Building." alt="Typing SVG" />
 
-<br />
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=KrsxhYT&style=for-the-badge&color=red" alt="profile views" />
+<a href="https://github.com/KrsxhYT">
+<img src="https://komarev.com/ghpvc/?username=KrsxhYT&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" />
+</a>
 
-</p>
+</div>
 
 ---
 
-## 🚀 About Me
+## About Me
+
+I'm **Krishna**, known online as **Krsxh** — an aspiring software developer and creative technologist interested in building useful digital products.
+
+I enjoy exploring software engineering, Android development, web technologies, AI, and graphic design.
+
+Currently focused on learning, experimenting, and turning ideas into working projects.
 
 ```yaml
-Name      : Krishna
-Username  : KrsxhYT
-Known As  : Krsxh • ExeItachi
-Age       : 17
-Location  : Rajasthan, India 🇮🇳
-Education : 12th Pass
+name: Krishna
+username: KrsxhYT
+alias: Krsxh
+role: Aspiring Software Developer
 
-Passion   : Coding • Designing • AI • Learning
-Personality: Ambivert
-Mind      : Calm • Calculated • Curious
-Goal      : Build impactful software & useful AI tools
+interests:
+  - Software Engineering
+  - Android Development
+  - Web Development
+  - Artificial Intelligence
+  - Open Source
+  - Graphic Design
+
+mindset: Calm. Calculated. Curious.
+goal: Build meaningful digital products.
+organization: KROVQEN
 ```
 
 ---
 
-## 📋 Table of Contents
+## Tech Stack
 
-- [About Me](#-about-me)
-- [Skills](#-skills)
-- [GitHub Stats](#-github-stats)
-- [Featured Work](#-featured-work)
-- [Portfolio](#-portfolio)
-- [Connect With Me](#-connect-with-me)
-- [Philosophy](#-philosophy)
-- [Disclaimer](#-disclaimer)
+### Development
 
----
-
-## 💻 Skills
-
-### 🌐 Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,mysql,firebase" alt="web icons" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js,ts,react,nodejs,firebase,mongodb,mysql&theme=dark" />
 </p>
 
----
+### Android Development
 
-### 🐍 Python
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,flask,django" alt="python icons" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,gradle,java&theme=dark" />
 </p>
 
----
+### Tools & Platforms
 
-### 📱 App Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,androidstudio,kotlin" alt="app icons" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,photoshop,linux,vercel&theme=dark" />
 </p>
 
----
-
-### 🎨 Design
+### Creative & AI
 
 - UI/UX Design
-- Graphic Design
-- Photoshop
-- Figma
-- Branding
+- Graphic Design & Branding
 - Logo Design
+- AI-assisted Development
+- Prompt Engineering
+- Creative Workflows
 
 ---
 
-### 🤖 Artificial Intelligence
+## GitHub Analytics
 
-- AI Prompt Engineering
-- AI Automation
-- AI Productivity
-- LLM Tools
-- AI Workflows
-- Generative AI Applications
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KrsxhYT&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=8B5CF6&text_color=E4E4E7" />
 
-## 📊 GitHub Stats
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrsxhYT&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=A78BFA&text_color=E4E4E7" />
 
-<p align="center">
+<br/><br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KrsxhYT&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img width="70%" src="https://streak-stats.demolab.com?user=KrsxhYT&theme=tokyonight&hide_border=true&background=09090B&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrsxhYT&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=KrsxhYT&theme=tokyonight&hide_border=true" alt="streak stats" />
-
-</p>
+</div>
 
 ---
 
-## 🚀 Featured Work
+## Featured Projects
 
-- Modern websites
-- Android applications
-- AI projects
-- Python tools
-- Graphic design
-- Open-source projects
+Explore my repositories for:
 
----
-
-## 🌍 Portfolio
-
-- Website: https://krsxhportfolio.vercel.app
+- Android applications and custom Telegram clients.
+- Web development experiments.
+- Python utilities and automation.
+- Open-source contributions.
+- Creative tools and digital projects.
 
 ---
 
-## 📫 Connect With Me
+## Organization
 
-- Email: krishnaagfxs@gmail.com
-- Telegram: https://t.me/KrsxhPy
-- Telegram Channel: https://t.me/ItachiCodes
-- Telegram Community: https://t.me/KnxGang
-- YouTube: https://youtube.com/@ExeItachiYT
+<div align="center">
 
----
+<a href="https://github.com/KROVQEN">
+<img src="https://img.shields.io/badge/KROVQEN-Independent%20Technology%20Organization-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-## 📖 Philosophy
+<br/><br/>
 
-> "Stay Calm. Stay Original. Keep Building."
+Contributing to ideas, software, and digital experiences through **KROVQEN**.
 
-Inspired by the teachings of the **Bhagavad Gita** 🕉️
+</div>
 
 ---
 
-## 📜 Disclaimer
+## Connect With Me
 
-- This profile represents my personal work and creative projects.
-- Everything shared here is intended for educational, creative, and informational purposes.
-- I do not support or promote illegal activities.
-- Respect everyone. Stay original. Never stop learning.
+<div align="center">
+
+<a href="https://t.me/KrsxhPy">
+<img src="https://img.shields.io/badge/Telegram-Connect-8B5CF6?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+<a href="https://youtube.com/@ExeItachiYT">
+<img src="https://img.shields.io/badge/YouTube-Subscribe-8B5CF6?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+<a href="https://t.me/ItachiCodes">
+<img src="https://img.shields.io/badge/Channel-Join-8B5CF6?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+<a href="https://t.me/KnxGang">
+<img src="https://img.shields.io/badge/Community-Join-8B5CF6?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="https://krsxhportfolio.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Explore-18181B?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<a href="mailto:krishnaagfxs@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-18181B?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-<p align="center">
+<div align="center">
 
-## ⭐ Thanks for visiting my profile!
+### Philosophy
 
-If you like my work, consider following me and checking out my repositories.
+**"Stay Calm. Stay Original. Keep Building."**
 
-</p>
+Inspired by the teachings of the Bhagavad Gita.
+
+<br/>
+
+<sub>© Krsxh · Building one idea at a time.</sub>
+
+</div>
